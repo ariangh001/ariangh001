@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔐 Application Security Engineer  <br>☁️ Interested in Web Application Security  <br>🛠️ Focused on secure SDLC, web vulnerabilities, and automation  <br>📚 Always learning, building, and improving systems  <br>💪 Into bodybuilding & boxing outside of work
+🔐 Application Security Engineer  <br>☁️ Interested in Web Application Security  <br>🛠️ Focused on secure SDLC, web vulnerabilities, and automation  <br>📚 Always learning, building, and improving systems  
 
 
 # 💻 Tech Stack:
